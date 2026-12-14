@@ -1,0 +1,139 @@
+
+.contenedor{
+    background-color: rgb(36, 243, 233);
+    width: 1024px;  
+    margin: 0 auto ; 
+}
+.titulo{
+    background-color: rgb(226, 209, 55);
+    width: 1000px;
+    margin: 0 auto 20px;
+    height: 200px;
+}
+.menu{
+    background-color: rgb(171, 103, 235);
+    width: 1000px;
+    margin: 0 auto 20px;
+    height: 50px;
+
+}
+.lista{
+    list-style: none;
+    margin: 0;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+}
+.lista li{
+    margin: 0px;
+}
+.lista li a{
+    display: block;
+    padding: 10px 50px;
+}
+.bienvenida{
+    background-color: chartreuse;
+    width: 450px;
+    float: left; margin-left: 12px;
+    
+}
+.novedades{
+    background-color: darkcyan;
+    width: 500px;
+    float: right;
+    margin-right: 12px;
+}
+.pie{
+    background-color: rgb(123, 104, 243);
+    clear: both;
+    width: 1000px ;
+    height: 75px;
+    margin: 0 auto ;
+}
+
+/* ENCABEZADO DE TODAS LAS PAGINAS */
+header {
+    background-color: #8e44ad;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border: 5px solid cyan;
+}
+
+/* MENU DE NAVEGACION */
+nav {
+    background-color: #ff69b4;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #8e44ad;
+    border-radius: 5px;
+}
+
+/* CONTENIDO DE TODAS LAS PAGINAS */
+main, section, .principal, .perfil,
+.galeria, .actividades, .proyectos, .contactos {
+    background-color: #d5f5e3;
+    text-align: center;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+/* TITULOS */
+h2 {
+    color: #8e44ad;
+}
+
+/* IMAGENES */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+/* GALERIA */
+.galeria img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border: 4px solid rgb(248, 138, 138);
+}
+
+/* LISTAS */
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+li {
+    padding: 10px;
+}
+
+/* PROYECTOS */
+.proyectos article {
+    background-color: white;
+    padding: 15px;
+    margin: 15px;
+    border-left: 5px solid purple;
+    border-radius: 5px;
+}
+
+/* PIE DE PAGINA */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
